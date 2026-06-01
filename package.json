@@ -1,0 +1,45 @@
+{
+  "name": "readme-roaster",
+  "version": "1.0.0",
+  "description": "Audits a GitHub README for clarity, install steps, examples, badges, and missing screenshots — then roasts it.",
+  "type": "module",
+  "bin": {
+    "readme-roaster": "bin/cli.js"
+  },
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "scripts": {
+    "start": "node bin/cli.js",
+    "roast": "node bin/cli.js README.md",
+    "test": "node --test"
+  },
+  "keywords": [
+    "readme",
+    "markdown",
+    "linter",
+    "audit",
+    "cli",
+    "documentation",
+    "roaster"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wenweilee12345/readme-roaster.git"
+  },
+  "bugs": {
+    "url": "https://github.com/wenweilee12345/readme-roaster/issues"
+  },
+  "homepage": "https://github.com/wenweilee12345/readme-roaster#readme"
+}

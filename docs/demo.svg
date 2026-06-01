@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="360" viewBox="0 0 720 360" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+  <rect width="720" height="360" rx="10" fill="#0d1117"/>
+  <rect width="720" height="34" rx="10" fill="#161b22"/>
+  <rect y="20" width="720" height="14" fill="#161b22"/>
+  <circle cx="22" cy="17" r="6" fill="#ff5f56"/>
+  <circle cx="44" cy="17" r="6" fill="#ffbd2e"/>
+  <circle cx="66" cy="17" r="6" fill="#27c93f"/>
+  <text x="360" y="22" fill="#8b949e" font-size="12" text-anchor="middle">readme-roaster</text>
+  <g font-size="14">
+    <text x="20" y="64" fill="#7ee787">$ <tspan fill="#c9d1d9">npx readme-roaster README.md</tspan></text>
+    <text x="20" y="98" fill="#f0f6fc" font-weight="bold">README Roaster</text>
+    <text x="20" y="116" fill="#8b949e">   auditing: README.md</text>
+    <text x="20" y="146" fill="#3fb950">PASS  <tspan fill="#c9d1d9">Has a clear title (10/10)</tspan></text>
+    <text x="20" y="170" fill="#3fb950">PASS  <tspan fill="#c9d1d9">Has install / setup steps (18/18)</tspan></text>
+    <text x="20" y="194" fill="#3fb950">PASS  <tspan fill="#c9d1d9">Has usage examples (20/20)</tspan></text>
+    <text x="20" y="218" fill="#d29922">WARN  <tspan fill="#c9d1d9">Has a screenshot or demo (0/15)</tspan></text>
+    <text x="40" y="238" fill="#58a6ff" font-size="12">-&gt; Add a terminal recording showing the tool running.</text>
+    <text x="20" y="278" fill="#30363d">------------------------------------------------</text>
+    <text x="20" y="304" fill="#f0f6fc" font-weight="bold">Score: <tspan fill="#3fb950">88/100  [B]</tspan>  <tspan fill="#3fb950">#################---</tspan></text>
+    <text x="20" y="326" fill="#8b949e" font-style="italic">Solid. A little polish from greatness.</text>
+  </g>
+</svg>
